@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Shreyas ❤️</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            font-family:
+                Arial,
+                sans-serif;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #f1f8ff,
+                    #fff3f7
+                );
+
+            color: #26333b;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 20px;
+        }
+
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            text-align: center;
+        }
+
+
+        .screen {
+            display: none;
+
+            background:
+                rgba(255, 255, 255, 0.96);
+
+            padding: 40px 25px;
+
+            border-radius: 30px;
+
+            box-shadow:
+                0 15px 40px
+                rgba(40, 70, 100, 0.12);
+
+            animation:
+                fadeIn 0.5s ease;
+        }
+
+
+        .screen.active {
+            display: block;
+        }
+
+
+        .emoji {
+            font-size: 70px;
+            margin-bottom: 15px;
+        }
+
+
+        h1 {
+            font-size: 42px;
+            line-height: 1.2;
+
+            margin:
+                10px 0 20px;
+
+            color: #456b88;
+        }
+
+
+        h2 {
+            font-size: 30px;
+            line-height: 1.4;
+
+            margin:
+                10px 0 20px;
+
+            color: #456b88;
+        }
+
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+
+            margin:
+                12px 0;
+        }
+
+
+        .small {
+            color: #71808a;
+            font-size: 15px;
+        }
+
+
+        button {
+            border: none;
+
+            background:
+                #456b88;
+
+            color: white;
+
+            padding:
+                14px 24px;
+
+            border-radius:
+                30px;
+
+            font-size:
+                16px;
+
+            font-weight:
+                bold;
+
+            cursor:
+                pointer;
+
+            margin:
+                8px;
+
+            transition:
+                transform 0.2s,
+                background 0.2s;
+        }
+
+
+        button:hover {
+            transform:
+                scale(1.05);
+
+            background:
+                #365a75;
+        }
+
+
+        .rakhi {
+            width:
+                170px;
+
+            height:
+                170px;
+
+            margin:
+                30px auto;
+
+            border-radius:
+                50%;
+
+            background:
+                #e5f1fa;
+
+            border:
+                5px solid #78a5c3;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            font-size:
+                75px;
+
+            cursor:
+                pointer;
+
+            transition:
+                transform 0.3s;
+        }
+
+
+        .rakhi:hover {
+            transform:
+                scale(1.08)
+                rotate(5deg);
+        }
+
+
+        .note {
+            background:
+                #f2f8fc;
+
+            border:
+                1px solid #d3e5f0;
+
+            border-radius:
+                22px;
+
+            padding:
+                20px;
+
+            margin:
+                25px 0;
+        }
+
+
+        .option {
+            display:
+                block;
+
+            width:
+                90%;
+
+            max-width:
+                520px;
+
+            margin:
+                12px auto;
+
+            background:
+                #f4f9fc;
+
+            color:
+                #3d596a;
+
+            border:
+                2px solid #cfe1ec;
+        }
+
+
+        .option:hover {
+            background:
+                #e5f1fa;
+        }
+
+
+        .message {
+            background:
+                #edf6fb;
+
+            border-radius:
+                20px;
+
+            padding:
+                18px;
+
+            margin-top:
+                20px;
+
+            font-weight:
+                bold;
+        }
+
+
+        .hidden {
+            display:
+                none;
+        }
+
+
+        .photo-wrapper {
+            margin:
+                25px auto;
+
+            max-width:
+                430px;
+
+            padding:
+                12px;
+
+            background:
+                white;
+
+            border-radius:
+                22px;
+
+            box-shadow:
+                0 8px 25px
+                rgba(40, 70, 100, 0.12);
+
+            transform:
+                rotate(1deg);
+
+            transition:
+                transform 0.3s;
+        }
+
+
+        .photo-wrapper:hover {
+            transform:
+                rotate(-1deg)
+                scale(1.02);
+        }
+
+
+        .photo-wrapper img {
+            width:
+                100%;
+
+            display:
+                block;
+
+            border-radius:
+                16px;
+        }
+
+
+        .photo-caption {
+            padding:
+                12px 5px 5px;
+
+            font-size:
+                15px;
+
+            color:
+                #71808a;
+        }
+
+
+        .final-heart {
+            font-size:
+                75px;
+
+            animation:
+                heartbeat 1.2s infinite;
+        }
+
+
+        .surprise-box {
+            background:
+                #edf6fb;
+
+            border:
+                1px solid #cfe1ec;
+
+            border-radius:
+                22px;
+
+            padding:
+                22px;
+
+            margin-top:
+                25px;
+
+            animation:
+                fadeIn 0.5s ease;
+        }
+
+
+        .confetti {
+            position:
+                fixed;
+
+            top:
+                -30px;
+
+            font-size:
+                24px;
+
+            pointer-events:
+                none;
+
+            animation:
+                fall 3s linear forwards;
+
+            z-index:
+                9999;
+        }
+
+
+        @keyframes fadeIn {
+
+            from {
+                opacity: 0;
+
+                transform:
+                    translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+
+        }
+
+
+        @keyframes heartbeat {
+
+            0%,
+            100% {
+                transform:
+                    scale(1);
+            }
+
+            50% {
+                transform:
+                    scale(1.15);
+            }
+
+        }
+
+
+        @keyframes fall {
+
+            from {
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity:
+                    1;
+            }
+
+            to {
+                transform:
+                    translateY(110vh)
+                    rotate(720deg);
+
+                opacity:
+                    0;
+            }
+
+        }
+
+
+        @media (max-width: 500px) {
+
+            h1 {
+                font-size:
+                    32px;
+            }
+
+            h2 {
+                font-size:
+                    25px;
+            }
+
+            p {
+                font-size:
+                    16px;
+            }
+
+            .screen {
+                padding:
+                    30px 18px;
+            }
+
+            .rakhi {
+                width:
+                    145px;
+
+                height:
+                    145px;
+
+                font-size:
+                    65px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- ================================
+         SCREEN 1
+    ================================= -->
+
+    <div
+        class="screen active"
+        id="screen1"
+    >
+
+        <div class="emoji">
+            👀
+        </div>
+
+
+        <h1>
+            Shreyassss...
+        </h1>
+
+
+        <p>
+            I made something for you. 😌
+        </p>
+
+
+        <p>
+            Yes, I actually put some effort
+            into this.
+            😂
+        </p>
+
+
+        <p class="small">
+            So don't judge the website.
+            <br>
+            Just open it. 😂
+        </p>
+
+
+        <button
+            onclick="nextScreen(2)"
+        >
+            Open it →
+        </button>
+
+    </div>
+
+
+
+    <!-- ================================
+         SCREEN 2
+    ================================= -->
+
+    <div
+        class="screen"
+        id="screen2"
+    >
+
+        <div class="emoji">
+            🪢
+        </div>
+
+
+        <h2>
+            Your virtual Rakhi ❤️
+        </h2>
+
+
+        <p>
+            Since I can't just pull out
+            a Rakhi from the screen...
+        </p>
+
+
+        <p>
+            this will have to do. 😂
+        </p>
+
+
+        <p class="small">
+            Tap it 👀
+        </p>
+
+
+        <div
+            class="rakhi"
+            onclick="unlockRakhi()"
+        >
+            🧿
+        </div>
+
+
+        <p
+            id="rakhiText"
+            class="small"
+        >
+            Go on... 😂
+        </p>
+
+    </div>
+
+
+
+    <!-- ================================
+         SCREEN 3
+    ================================= -->
+
+    <div
+        class="screen"
+        id="screen3"
+    >
+
+        <div class="emoji">
+            ❤️
+        </div>
+
+
+        <h2>
+            Happy Raksha Bandhan,
+            Shreyas!
+        </h2>
+
+
+        <div class="note">
+
+            <p>
+                Some people enter your life
+                as friends...
+            </p>
+
+
+            <p>
+                and somehow end up becoming
+                <strong>
+                    more than just friends.
+                </strong>
+            </p>
+
+
+            <p>
+                That's kind of what happened
+                with us. 😌
+            </p>
+
+        </div>
+
+
+        <p>
+            We've had our random conversations,
+            stupid jokes, teasing,
+            and all those little moments
+            that make a friendship special.
+        </p>
+
+
+        <p>
+            And somewhere along the way,
+            you earned yourself the
+            <strong>
+                brother title. 😂
+            </strong>
+        </p>
+
+
+        <button
+            onclick="nextScreen(4)"
+        >
+            Let's test this brother title 😂
+        </button>
+
+    </div>
+
+
+
+    <!-- ================================
+         SCREEN 4
+    ================================= -->
+
+    <div
+        class="screen"
+        id="screen4"
+    >
+
+        <p
+            class="small"
+            id="progress"
+        >
+            Question 1 of 4
+        </p>
+
+
+        <h2
+            id="question"
+        >
+            Question
+        </h2>
+
+
+        <div
+            id="options"
+        >
+        </div>
+
+
+        <div
+            id="quizMessage"
+            class="message hidden"
+        >
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================
+         SCREEN 5
+    ================================= -->
+
+    <div
+        class="screen"
+        id="screen5"
+    >
+
+        <div class="emoji">
+            📸
+        </div>
+
+
+        <h2>
+            One little memory ❤️
+        </h2>
+
+
+        <p>
+            One photo is enough.
+            <br>
+            No need to expose all our nonsense. 😂
+        </p>
+
+
+        <div class="photo-wrapper">
+
+            <img
+                src="photos/shreyas.jpg"
+                alt="Shreyas and me"
+            >
+
+
+            <div class="photo-caption">
+                One of those memories I'm glad I have. ❤️
+            </div>
+
+        </div>
+
+
+        <button
+            onclick="nextScreen(6)"
+        >
+            Okay, moving on 👀
+        </button>
+
+    </div>
+
+
+
+    <!-- ================================
+         SCREEN 6
+    ================================= -->
+
+    <div
+        class="screen"
+        id="screen6"
+    >
+
+        <div class="final-heart">
+            🫶
+        </div>
+
+
+        <h2>
+            Okay Shreyas...
+        </h2>
+
+
+        <p>
+            Enough of making this
+            unnecessarily dramatic. 😂
+        </p>
+
+
+        <p>
+            I'm genuinely happy
+            that you're one of the people
+            I got to meet and keep in my life.
+        </p>
+
+
+        <p>
+            Some bonds don't need
+            a big explanation.
+        </p>
+
+
+        <p>
+            They just work.
+            ❤️
+        </p>
+
+
+        <p>
+            And ours is one of them.
+            🫶
+        </p>
+
+
+        <button
+            onclick="nextScreen(7)"
+        >
+            One last thing →
+        </button>
+
+    </div>
+
+
+
+    <!-- ================================
+         SCREEN 7
+    ================================= -->
+
+    <div
+        class="screen"
+        id="screen7"
+    >
+
+        <div class="final-heart">
+            ❤️
+        </div>
+
+
+        <h2>
+            One thing I want to say...
+        </h2>
+
+
+        <p>
+            We may not have started out
+            as siblings...
+        </p>
+
+
+        <p>
+            but somewhere along the way,
+            you became someone I genuinely
+            consider family.
+            🫶
+        </p>
+
+
+        <p>
+            Thank you for all the laughs,
+            the random conversations,
+            the support,
+            and just being you.
+        </p>
+
+
+        <p>
+            I'm really lucky to have
+            a brother like you.
+            ❤️
+        </p>
+
+
+        <h2>
+            Happy Raksha Bandhan! ❤️😂
+        </h2>
+
+
+        <p>
+            — Your sister ❤️
+        </p>
+
+
+        <button
+            onclick="finalSurprise()"
+        >
+            One more surprise 👀
+        </button>
+
+
+        <div
+            id="surpriseBox"
+            class="surprise-box hidden"
+        >
+
+            <h2>
+                🎁 OFFICIAL ANNOUNCEMENT
+            </h2>
+
+
+            <p>
+                After careful consideration...
+            </p>
+
+
+            <p>
+                Your application for
+                <strong>
+                    "Brother"
+                </strong>
+                has been approved. 😂
+            </p>
+
+
+            <h2>
+                STATUS: ACCEPTED 🫶
+            </h2>
+
+
+            <p>
+                No cancellation.
+                <br>
+                No returns.
+                <br>
+                No switching sisters. 😂
+            </p>
+
+
+            <p>
+                Happy Rakhi, Shreyas! ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+
+    /* ================================
+       SCREEN NAVIGATION
+    ================================= */
+
+    function nextScreen(number) {
+
+        const screens =
+            document.querySelectorAll(
+                ".screen"
+            );
+
+
+        screens.forEach(
+            function(screen) {
+
+                screen.classList.remove(
+                    "active"
+                );
+
+            }
+        );
+
+
+        document
+            .getElementById(
+                "screen" + number
+            )
+            .classList.add(
+                "active"
+            );
+
+
+        window.scrollTo(
+            0,
+            0
+        );
+
+    }
+
+
+
+    /* ================================
+       RAKHI
+    ================================= */
+
+    function unlockRakhi() {
+
+        const text =
+            document.getElementById(
+                "rakhiText"
+            );
+
+
+        text.innerHTML =
+            "✨ Caught you, Shreyas! 😂";
+
+
+        setTimeout(
+            function() {
+
+                nextScreen(3);
+
+            },
+            900
+        );
+
+    }
+
+
+
+    /* ================================
+       QUIZ
+    ================================= */
+
+    const questions = [
+
+        {
+
+            question:
+                "Who starts the teasing first? 😂",
+
+            options: [
+
+                "Me 😇",
+
+                "Shreyas 😏",
+
+                "Whoever gets the chance first 😂"
+
+            ],
+
+            responses: [
+
+                "Very innocent answer. 😂",
+
+                "I knew you'd pick that. 😏",
+
+                "Exactly. No one is safe. 😂"
+
+            ]
+
+        },
+
+
+        {
+
+            question:
+                "Who takes longer to reply? 📱",
+
+            options: [
+
+                "Me",
+
+                "Shreyas",
+
+                "Both of us 😂"
+
+            ],
+
+            responses: [
+
+                "Don't expose me like that. 😂",
+
+                "Caught you! 👀",
+
+                "The safest answer. 😂"
+
+            ]
+
+        },
+
+
+        {
+
+            question:
+                "What is the best thing about our bond? ❤️",
+
+            options: [
+
+                "The jokes 😂",
+
+                "The random conversations",
+
+                "Everything 🫶"
+
+            ],
+
+            responses: [
+
+                "Definitely the jokes. 😂",
+
+                "Those random conversations are actually the best. ❤️",
+
+                "Okay okay, getting emotional now. 🥹"
+
+            ]
+
+        },
+
+
+        {
+
+            question:
+                "Are you officially my brother now? 👀",
+
+            options: [
+
+                "Yes ❤️",
+
+                "Unfortunately yes 😂",
+
+                "I need to think about it..."
+
+            ],
+
+            responses: [
+
+                "Correct answer. 🫶",
+
+                "Too late. You're stuck now. 😂",
+
+                "Application rejected. Brother status already active. 😂"
+
+            ]
+
+        }
+
+    ];
+
+
+    let currentQuestion = 0;
+
+
+
+    /* ================================
+       LOAD QUESTION
+    ================================= */
+
+    function loadQuestion() {
+
+        const question =
+            questions[
+                currentQuestion
+            ];
+
+
+        document
+            .getElementById(
+                "progress"
+            )
+            .innerText =
+                "Question " +
+                (currentQuestion + 1) +
+                " of " +
+                questions.length;
+
+
+        document
+            .getElementById(
+                "question"
+            )
+            .innerText =
+                question.question;
+
+
+        const optionsDiv =
+            document.getElementById(
+                "options"
+            );
+
+
+        optionsDiv.innerHTML =
+            "";
+
+
+        document
+            .getElementById(
+                "quizMessage"
+            )
+            .classList.add(
+                "hidden"
+            );
+
+
+        question.options.forEach(
+            function(
+                option,
+                index
+            ) {
+
+
+                const button =
+                    document.createElement(
+                        "button"
+                    );
+
+
+                button.innerText =
+                    option;
+
+
+                button.className =
+                    "option";
+
+
+                button.onclick =
+                    function() {
+
+                        showQuizResult(
+                            question
+                                .responses[
+                                    index
+                                ]
+                        );
+
+                    };
+
+
+                optionsDiv.appendChild(
+                    button
+                );
+
+            }
+        );
+
+    }
+
+
+
+    /* ================================
+       QUIZ RESULT
+    ================================= */
+
+    function showQuizResult(
+        message
+    ) {
+
+        const result =
+            document.getElementById(
+                "quizMessage"
+            );
+
+
+        result.innerText =
+            message;
+
+
+        result.classList.remove(
+            "hidden"
+        );
+
+
+        setTimeout(
+            function() {
+
+                currentQuestion++;
+
+
+                if (
+                    currentQuestion <
+                    questions.length
+                ) {
+
+                    loadQuestion();
+
+                }
+
+                else {
+
+                    nextScreen(5);
+
+                }
+
+            },
+            1300
+        );
+
+    }
+
+
+
+    /* ================================
+       START QUIZ
+    ================================= */
+
+    document
+        .querySelector(
+            '[onclick="nextScreen(4)"]'
+        )
+        .addEventListener(
+            "click",
+            function() {
+
+                currentQuestion =
+                    0;
+
+                loadQuestion();
+
+            }
+        );
+
+
+
+    /* ================================
+       FINAL SURPRISE
+    ================================= */
+
+    function finalSurprise() {
+
+        const box =
+            document.getElementById(
+                "surpriseBox"
+            );
+
+
+        box.classList.remove(
+            "hidden"
+        );
+
+
+        createConfetti();
+
+    }
+
+
+
+    /* ================================
+       CONFETTI
+    ================================= */
+
+    function createConfetti() {
+
+        const emojis = [
+
+            "❤️",
+            "🫶",
+            "🎉",
+            "✨",
+            "💙",
+            "😂",
+            "🎓"
+
+        ];
+
+
+        for (
+            let i = 0;
+            i < 45;
+            i++
+        ) {
+
+
+            const piece =
+                document.createElement(
+                    "div"
+                );
+
+
+            piece.className =
+                "confetti";
+
+
+            piece.innerText =
+                emojis[
+                    Math.floor(
+                        Math.random() *
+                        emojis.length
+                    )
+                ];
+
+
+            piece.style.left =
+                Math.random() *
+                100 +
+                "vw";
+
+
+            piece.style.animationDuration =
+                (
+                    2 +
+                    Math.random() * 2
+                ) +
+                "s";
+
+
+            piece.style.animationDelay =
+                Math.random() *
+                0.8 +
+                "s";
+
+
+            document.body.appendChild(
+                piece
+            );
+
+
+            setTimeout(
+                function() {
+
+                    piece.remove();
+
+                },
+                4500
+            );
+
+        }
+
+    }
+
+
+</script>
+
+
+</body>
+
+</html>
